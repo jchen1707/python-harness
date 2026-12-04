@@ -16,8 +16,10 @@ Postgres + pgvector).
   scaling, extensibility, concurrency, containers, dependency policy (load with `/arch`).
 - `pyproject.toml` — tool config (ruff, mypy, pytest) + the approved app stack as the
   opt-in `app` extra (no runtime deps by default).
+<!-- harness:agnostic -->
 - `.agents/` — portable skills, agent prompts, and workflows. This is the canonical
   capability directory.
+<!-- /harness:agnostic -->
 - `.claude/` — the Claude Code adapter: settings, hooks, slash commands, and symlinks to
   the canonical `.agents/` capability directories.
 <!-- harness:agnostic -->
